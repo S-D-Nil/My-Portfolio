@@ -77,15 +77,15 @@ sr.reveal(".home-scroll", { delay: 200});
 
 sr.reveal(".home-img", { origin: "right", delay: 300});
 
-sr.reveal(".about-img", { delay: 250 });
+sr.reveal(".about-img", { delay: 200 });
 
-sr.reveal(".about-subtitle", { delay: 250 });
+sr.reveal(".about-subtitle", { delay: 200 });
 
-sr.reveal(".about-profession", { delay: 300 });
+sr.reveal(".about-profession", { delay: 220 });
 
-sr.reveal(".about-text", { delay: 350 });
+sr.reveal(".about-text", { delay: 250 });
 
-sr.reveal(".about-social-icon", { delay: 300, interval: 200 });
+sr.reveal(".about-social-icon", { delay: 200, interval: 200 });
 
 sr.reveal(".skills-subtitle", {});
 
@@ -93,17 +93,17 @@ sr.reveal(".skills-name", { distance: "20px", delay: 50, interval: 100 });
 
 sr.reveal(".skills-img", { delay: 200 });
 
-sr.reveal(".webproject", { interval: 200, duration: 2000 });
+sr.reveal(".webproject", { interval: 200, duration: 1000 });
 
-sr.reveal(".portfolio-img", { interval: 200, delay: 200, origin: "bottom", reset: false,duration: 3000 });
+sr.reveal(".portfolio-img", { interval: 200, delay: 100, origin: "bottom",duration: 1000 });
 
 sr.reveal(".contact-subtitle", {origin: "left", reset: false, delay: 400, duration: 3000 });
 
-sr.reveal(".contact-text", { interval: 200, origin: "left", reset: false,delay: 400, duration: 3000 });
+sr.reveal(".contact-text", { interval: 200, origin: "left", reset: false,delay: 400, duration: 2000 });
 
-sr.reveal(".contact-input", { delay: 400, origin: "left", reset: false, duration: 3000 });
+sr.reveal(".contact-input", { delay: 400, origin: "left", reset: false, duration: 2000 });
 
-sr.reveal(".contact-button", { delay: 500, origin: "right", reset: false, duration: 3000 });
+sr.reveal(".contact-button", { delay: 500, origin: "right", reset: false, duration: 2000 });
 
 document.addEventListener("DOMContentLoaded", function () {
   alert(
