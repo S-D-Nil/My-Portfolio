@@ -73,25 +73,29 @@ const sr = ScrollReveal({
 
 sr.reveal(".home-title", {});
 
+sr.reveal(".tagline", { delay: 200,origin: "left"});
+
 sr.reveal(".home-scroll", { delay: 200});
 
 sr.reveal(".home-img", { origin: "right", delay: 300});
 
-sr.reveal(".about-img", { delay: 200 });
+sr.reveal(".about-img", { delay: 200,duration: 1500 });
 
-sr.reveal(".about-subtitle", { delay: 200 });
+sr.reveal(".about-subtitle", { delay: 200,duration: 1500 });
 
-sr.reveal(".about-profession", { delay: 220 });
+sr.reveal(".about-profession", { delay: 220,duration: 1500 });
 
-sr.reveal(".about-text", { delay: 250 });
+sr.reveal(".about-text", { delay: 250,duration: 1500 });
 
-sr.reveal(".about-social-icon", { delay: 200, interval: 200 });
+sr.reveal(".about-social-icon", { delay: 100, interval: 200 });
 
 sr.reveal(".skills-subtitle", {});
 
-sr.reveal(".skills-name", { distance: "20px", delay: 50, interval: 100 });
+sr.reveal(".skills-name", { distance: "20px",interval: 100 });
 
 sr.reveal(".skills-img", { delay: 200 });
+
+sr.reveal(".blog-card", { interval: 200, duration: 1000 });
 
 sr.reveal(".webproject", { interval: 200, duration: 1000 });
 

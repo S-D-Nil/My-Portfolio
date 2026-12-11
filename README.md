@@ -46,10 +46,10 @@ This project showcases my skills, experience, and work as a **Full-Stack Web Dev
 ## 📸 Screenshots
 
 ### Home Section
-![Project Screenshot 1](https://i.postimg.cc/KvjK7BRr/Project1.jpg)
+![Project Screenshot 1](images/readmep1.png)
 
-### Skills & Projects
-![Project Screenshot 2](https://i.postimg.cc/zfC3Dkc5/Project2.jpg)
+### About
+![Project Screenshot 2](images/readmep2.png)
 ---
 
 <div align="center"><h1>✍️ Author</h1>

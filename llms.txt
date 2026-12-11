@@ -1,35 +1,33 @@
-# S.D.Nil — Full Stack Web Developer
+# S.D.Nil (sdnil): Web Developer in Chattogram, Bangladesh
 
-> Personal portfolio of S.D.Nil, a Full Stack Web Developer and UI/UX Designer based in Chattogram, Bangladesh. Specializes in building responsive, animated, and interactive web experiences.
+> Portfolio of S.D.Nil (sdnil), a full-stack web developer and UI/UX designer in Chattogram, Bangladesh, who builds responsive, animated and interactive websites.
 
-## About
+The sdnil portfolio shows the work of S.D.Nil, from design to code.
 
-S.D.Nil is a passionate full-stack developer and designer focused on crafting visually appealing, user-friendly websites. With expertise spanning front-end and back-end technologies, S.D.Nil brings both design sensibility and engineering capability to every project.
+- Location: Lalkhan Bazar, Chattogram, Bangladesh
+- Development: HTML, CSS, JavaScript, SCSS, TypeScript, React, Next.js, Vue, Node.js, Tailwind CSS, Python, PHP, Java, C, C++, Bash
+- Design: Figma, Adobe XD, Adobe Illustrator, Photoshop
 
-## Skills
+## Photo
 
-### Development
-HTML, CSS, JavaScript, SCSS, React, Next.js, Vue, Node.js, TypeScript, Tailwind CSS, Python, PHP, Java, C, C++, Bash
-
-### Design
-Figma, Adobe XD, Adobe Illustrator, Photoshop
+- [Photo of S.D.Nil](https://sdnilportfolio.vercel.app/images/me11.png): S.D.Nil, web developer from Chattogram
 
 ## Projects
 
-- Do You Love Me? — Interactive web experience: https://do-you-love-me-d.vercel.app/
-- I Love You Animation — CSS/JS animation project: https://l-love-you-animation-nil.vercel.app/
-- Tree Of Love — Visual web project: https://tree-of-love-nil.vercel.app/
-- ToDo List App — Task management web app: https://to-do-list-app-nil.vercel.app/
+- [Do You Love Me?](https://do-you-love-me-d.vercel.app/): Interactive web experience
+- [I Love You Animation](https://l-love-you-animation-nil.vercel.app/): CSS and JavaScript animation
+- [Tree Of Love](https://tree-of-love-nil.vercel.app/): Visual web project
+- [ToDo List App](https://to-do-list-app-nil.vercel.app/): Task management web app
+- [Happy Birthday Wish](https://happy-birthday-wish-sdnil.vercel.app/): Digital birthday wish
 
 ## Contact
 
-- Email: gamersclub3232@gmail.com
-- GitHub: https://github.com/S-D-Nil
-- Instagram: https://www.instagram.com/_s.d.nil_
-- Facebook: https://www.facebook.com/share/15ZjjcF7VE/
-- Location: Lalkhan Bazar, Chattogram, Bangladesh
+- [Email](mailto:gamersclub3232@gmail.com): gamersclub3232@gmail.com
+- [GitHub](https://github.com/S-D-Nil): Code and repositories
+- [Instagram](https://www.instagram.com/_s.d.nil_): @_s.d.nil_
+- [Facebook](https://www.facebook.com/share/15ZjjcF7VE/): Facebook profile
 
-## More Information
+## Optional
 
-- Portfolio: https://sdnilportfolio.vercel.app/
-- Sitemap: https://sdnilportfolio.vercel.app/sitemap.xml
+- [Portfolio website](https://sdnilportfolio.vercel.app/): The full sdnil portfolio
+- [Sitemap](https://sdnilportfolio.vercel.app/sitemap.xml): XML sitemap
