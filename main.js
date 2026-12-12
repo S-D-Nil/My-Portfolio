@@ -100,7 +100,7 @@ sr.reveal(".blog-card", { interval: 200, duration: 1000 });
 sr.reveal(".webproject", { interval: 200, duration: 1500 });
 
 document.addEventListener("DOMContentLoaded", function () {
-  aler(
+  alert(
     "Welcome to the personal Portfolio website of S.D.Nil. Feel free to DM."
   );
 });
