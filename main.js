@@ -63,7 +63,7 @@ function scrollActive() {
 const sr = ScrollReveal({
   origin: "top",
 
-  distance: "100px",
+  distance: "80px",
 
   duration: 2000,
 
@@ -71,21 +71,21 @@ const sr = ScrollReveal({
 
 });
 
-sr.reveal(".home-title", {});
+sr.reveal(".home-title", {distance: "100px"});
 
-sr.reveal(".tagline", { delay: 200,origin: "left"});
+sr.reveal(".tagline", { delay: 200,origin: "left",distance: "100px"});
 
 sr.reveal(".home-scroll", { delay: 200});
 
-sr.reveal(".home-img", { origin: "right", delay: 300});
+sr.reveal(".home-img", { origin: "right", delay: 300,distance: "100px"});
 
-sr.reveal(".about-img", { delay: 200,duration: 1500 });
+sr.reveal(".about-img", { delay: 100,duration: 1500 });
 
-sr.reveal(".about-subtitle", { delay: 200,duration: 1500 });
+sr.reveal(".about-subtitle", { delay: 100,duration: 1500 });
 
-sr.reveal(".about-profession", { delay: 220,duration: 1500 });
+sr.reveal(".about-profession", { delay: 120,duration: 1500 });
 
-sr.reveal(".about-text", { delay: 250,duration: 1500 });
+sr.reveal(".about-text", { delay: 150,duration: 1500 });
 
 sr.reveal(".about-social-icon", { delay: 100, interval: 200 });
 
@@ -93,24 +93,14 @@ sr.reveal(".skills-subtitle", {});
 
 sr.reveal(".skills-name", { distance: "20px",interval: 100 });
 
-sr.reveal(".skills-img", { delay: 200 });
+sr.reveal(".skills-img", { delay: 100 });
 
 sr.reveal(".blog-card", { interval: 200, duration: 1000 });
 
-sr.reveal(".webproject", { interval: 200, duration: 1000 });
-
-sr.reveal(".portfolio-img", { interval: 200, delay: 100, origin: "bottom",duration: 1000 });
-
-sr.reveal(".contact-subtitle", {origin: "left", reset: false, delay: 400, duration: 3000 });
-
-sr.reveal(".contact-text", { interval: 200, origin: "left", reset: false,delay: 400, duration: 2000 });
-
-sr.reveal(".contact-input", { delay: 400, origin: "left", reset: false, duration: 2000 });
-
-sr.reveal(".contact-button", { delay: 500, origin: "right", reset: false, duration: 2000 });
+sr.reveal(".webproject", { interval: 200, duration: 1500 });
 
 document.addEventListener("DOMContentLoaded", function () {
-  alert(
+  aler(
     "Welcome to the personal Portfolio website of S.D.Nil. Feel free to DM."
   );
 });

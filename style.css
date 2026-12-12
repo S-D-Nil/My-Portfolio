@@ -718,7 +718,7 @@ img {
 
   .home-img {
     width: 524px;
-    max-height: 850px;
+    max-height: 840px;
     right: 10%;
   }
 
@@ -773,7 +773,8 @@ img {
 
 @media screen and (max-width: 768px) {
   .tagline {
-    bottom: 42vh;
+    bottom: 43vh;
+    font-size: 1rem;
   }
 
   .blog-container {
@@ -874,4 +875,14 @@ img {
   display: flex;
   justify-content: center;
   margin-top: 50px;
+}
+
+.contact-social {
+  font-size: 1.4rem;
+  letter-spacing: 10px;
+  margin: 0 var(--mb1);
+}
+
+.contact-social:hover {
+  color: var(--first-color);
 }
