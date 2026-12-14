@@ -290,7 +290,7 @@ img {
 
   bottom: 0;
 
-  width: 290px;
+  width: 260px;
   max-height: 650px;
 
 }
@@ -774,7 +774,7 @@ img {
 @media screen and (max-width: 768px) {
   .tagline {
     bottom: 45vh;
-    font-size: 1rem;
+    font-size: 0.9rem;
   }
 
   .blog-container {
